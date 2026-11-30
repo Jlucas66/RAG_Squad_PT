@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+rank_bm25
+spacy>=3.7
+# opcional: recuperador denso com sentence-transformers (python avaliar_recuperacao.py --st)
+# sentence-transformers
